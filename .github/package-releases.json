@@ -97,11 +97,11 @@
   },
   "liberusoftware/identity-core-filament": {
     "path": "modules/identity-core-filament",
-    "reference": "4b1cd32a207d3b1c267f236eef87139d3fb700e4",
+    "reference": "5c679dd74ceeb5e4e12928a94480ab5283df17c7",
     "repository": "https://github.com/liberusoftware/module-identity-core-filament",
-    "source_signature": "ecebf2eea53d2f2b393e316069f6d1d4527f6871dabcd3726a95fb6fe336f78d",
-    "source_tree": "e3c6e453e8b15c88b8d76e56a0fd12d89bbf274a",
-    "version": "1.8.1"
+    "source_signature": "8a91c359c905b6c1e54a457dbb938d8a5d8d2ce71a863e17520b2576d93822f0",
+    "source_tree": "5d1299cbbd2d663db19f129a6c68348b44337215",
+    "version": "1.8.4"
   },
   "liberusoftware/identity-socialstream": {
     "path": "modules/identity-socialstream",
@@ -121,11 +121,11 @@
   },
   "liberusoftware/integrations": {
     "path": "modules/integrations",
-    "reference": "5bd39e562760c2fc22d6af358eef0e5bf09691a9",
+    "reference": "fd397615f6c1eb9afd39b2be05970904c7410fa6",
     "repository": "https://github.com/liberusoftware/module-integrations",
-    "source_signature": "32236bbf0a4444f8594ea6afda17226ab91bafcf19c344e0fba4db7f3e628066",
-    "source_tree": "0118a20212fca6396868207bb50eb3e9acf307cf",
-    "version": "1.15.1"
+    "source_signature": "c121ca4ca28d676d0390a342c9e344e07210c9acd9c54b4fc6f100f53aa88fc3",
+    "source_tree": "41478527ec72aa7ed04f5e92c39ab62ed134d698",
+    "version": "1.15.3"
   },
   "liberusoftware/jetstream-bridge": {
     "path": "modules/jetstream-bridge",
@@ -393,11 +393,11 @@
   },
   "liberusoftware/module-genealogy-people": {
     "path": "modules/genealogy-people",
-    "reference": "5dfe6c6b6cd832dc14fe4524100a6a90c4b38570",
+    "reference": "992b3d0d40e7e9f449d3d9728909813bded54201",
     "repository": "https://github.com/liberusoftware/module-genealogy-people",
-    "source_signature": "fca73f53053901ea8cfc582a12071ac530c1a00486294fbccb480c5435d81014",
-    "source_tree": "40576bf7833f3130d7dab7a6cc7c5d601593ad1c",
-    "version": "1.1.1"
+    "source_signature": "1734a0c7406c4c59f8a52f58a0a8c2a060eef4d7e86091ab3e0fafd7defab96f",
+    "source_tree": "406b786e3912ba91fcddf6846ef3ad65097be279",
+    "version": "1.1.2"
   },
   "liberusoftware/module-genealogy-people-api": {
     "path": "modules/genealogy-people-api",
@@ -425,11 +425,11 @@
   },
   "liberusoftware/module-genealogy-places": {
     "path": "modules/genealogy-places",
-    "reference": "97bb7968b75ece2f0bf881d90ed5d6158ae5c25b",
+    "reference": "a9c472861ef13dcf2939bc289ecccb6625c36806",
     "repository": "https://github.com/liberusoftware/module-genealogy-places",
-    "source_signature": "663212adc6ef7ea50c3e524b4fb7ed87de72d9a1078b3827c5d6c089629a8039",
-    "source_tree": "f32248d8bbeb8feb7d19c0434d4307b914267281",
-    "version": "1.1.1"
+    "source_signature": "6a1dc216a2258d273bd6626e98f0fab5aae4578a2ef361652fc9d32f2b1debf5",
+    "source_tree": "7e8d324e3211ac1690f9cc66331062fed9a75d2f",
+    "version": "1.1.2"
   },
   "liberusoftware/module-genealogy-places-api": {
     "path": "modules/genealogy-places-api",
