@@ -7,7 +7,8 @@
     "php": "^8.5",
     "illuminate/database": "^13.38.0",
     "illuminate/support": "^13.38.0",
-    "liberusoftware/module-manager": "^1.0"
+    "liberusoftware/module-manager": "^1.0",
+    "liberusoftware/organizations-teams": "^1.0"
   },
   "autoload": {
     "psr-4": {
@@ -19,16 +20,18 @@
       "name": "integrations"
     }
   },
-  "version": "1.8.4",
+  "version": "1.15.3",
   "autoload-dev": {
     "psr-4": {
       "Liberu\\Foundation\\Integrations\\Tests\\": "tests/"
     }
   },
   "require-dev": {
+    "filament/filament": "^5.11",
+    "laravel/socialite": "^5.16",
+    "liberusoftware/identity-socialstream": "^1.0",
     "liberusoftware/package-testbench": "^1.5",
-    "pestphp/pest": "^5.3.3",
-    "mailchimp/marketing": "^3.0"
+    "pestphp/pest": "^5.3.3"
   },
   "scripts": {
     "test": "pest"
