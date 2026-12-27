@@ -158,6 +158,7 @@
         "spiral/roadrunner-http": "^4.2.1"
     },
     "require-dev": {
+        "baer-software/larabeacon": "^3.6",
         "fakerphp/faker": "^1.24.1",
         "filament/upgrade": "^5.11.0",
         "fruitcake/laravel-debugbar": "^4.4.4",
